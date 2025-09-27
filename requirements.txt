@@ -1,0 +1,10 @@
+# Eu (o leigo) escrevendo:
+# Esta é a minha lista de ferramentas que o Python precisa baixar da internet.
+# Cada linha é uma ferramenta.
+
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+pytest
